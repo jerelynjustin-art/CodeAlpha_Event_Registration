@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EventHub - Student Registration</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'eventapp/style.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="site-header">
+        <h1>EventHub</h1>
+        <p>Join an event today!</p>
+    </header>
+
+    <div class="main-card">
+
+        <h2 class="section-title">Student Event Registration</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+           {% if form.errors %}
+    <div class="error-message">
+        {% for field in form %}
+            {% for error in field.errors %}
+                <p>{{ error }}</p>
+            {% endfor %}
+        {% endfor %}
+
+        {% for error in form.non_field_errors %}
+            <p>{{ error }}</p>
+        {% endfor %}
+    </div>
+{% endif %}
+
+{{ form.as_p }}
+
+            <button type="submit">Register Now</button>
+        </form>
+
+        <a class="back-link" href="/">← Back to Home</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

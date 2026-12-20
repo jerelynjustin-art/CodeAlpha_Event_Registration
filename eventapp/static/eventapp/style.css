@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(rgba(0, 20, 30, 0.25),
+                        rgba(0, 20, 30, 0.35)),
+        url("/static/eventapp/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    margin: auto;
+}
+
+.site-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+    text-shadow: 0 2px 8px #000;
+}
+
+.site-header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 17px;
+}
+
+.main-card {
+    background: rgba(255, 255, 255, 0.91);
+    color: #18333b;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+}
+
+.section-title {
+    color: #087b72;
+    margin-bottom: 22px;
+    font-size: 25px;
+}
+
+.event-card {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid #c8e3df;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 13px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.event-card h3 {
+    color: #087b72;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.register-btn,
+button {
+    display: inline-block;
+    background: linear-gradient(135deg, #008f83, #075c70);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.register-btn:hover,
+button:hover {
+    background: #064c59;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b9d2d0;
+    border-radius: 8px;
+    margin-top: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+form p {
+    margin-bottom: 18px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #087b72;
+    text-decoration: none;
+}
+
+.success {
+    background: rgba(255, 255, 255, 0.93);
+    color: #18333b;
+    padding: 40px;
+    margin: 50px auto;
+    max-width: 650px;
+    text-align: center;
+    border-radius: 18px;
+}
+
+.success h1 {
+    color: #087b72;
+    margin-bottom: 20px;
+}
+
+.success p {
+    margin: 15px 0;
+}
+
+.footer {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    text-shadow: 0 2px 5px #000;
+}
+
+@media (max-width: 600px) {
+    .site-header h1 {
+        font-size: 30px;
+    }
+
+    .main-card {
+        padding: 20px;
+    }
+
+    .event-card {
+        padding: 18px;
+    }
+}
